@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply min-h-screen bg-slate-950 text-white font-sans; }
+.bg-grid {
+  background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: -10px -10px;
+}
+.glass { backdrop-filter: blur(8px); background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.06)); border: 1px solid rgba(255,255,255,.15); }
+.section { scroll-margin-top: 96px; }
+details[open] summary svg { transform: rotate(180deg); }
